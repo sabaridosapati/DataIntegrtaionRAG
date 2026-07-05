@@ -1,0 +1,5 @@
+.env
+RAGUI/
+data/
+__pycache__/
+*.pyc
